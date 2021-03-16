@@ -8,4 +8,4 @@ To make a suggestion use:
 ex: 
 `!suggest We should have more channels to discuss vim and how bad it is`
 
-Suggestions are anonymous and appear in the `#suggestion-log` channel. Feel free to suggest at will!
+Suggestions are anonymous and appear in the `#suggestion-log` channel. Go there to vote on the suggestions you'd like to see happen!
